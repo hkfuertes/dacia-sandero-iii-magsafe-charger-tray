@@ -8,8 +8,6 @@ Everything is parametric in [SolidCraft](https://solidcraft.app) (`dacia_sandero
 |---|---|---|
 | ![MagSafe stand](images/magsafe-iso.png) | ![Rear view](images/magsafe-rear.png) | ![Organizer](images/organizer-iso.png) |
 
-![Top view](images/magsafe-top.png)
-
 ## Parts
 
 | Body | Configuration | Print plate |
